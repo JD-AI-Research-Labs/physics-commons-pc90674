@@ -1,0 +1,6 @@
+first 100 return terms x 10^12, floor = 469902103075
+return sum < 11/20, positive atom test passed
+toy torus coverings = 10256 zero sector = 2042 normal wave variance in sector = 100/1021
+direct counts match transfer by flux and wave for 6 cases
+exact transfer-frequency comparisons = 234
+commutator orientation, envelope and contact comparisons = 124
